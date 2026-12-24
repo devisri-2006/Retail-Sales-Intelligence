@@ -1,0 +1,31 @@
+{
+  "payload": {
+    "total_test_slices": 857,
+    "flagged_slices": 614,
+    "flagged_rate": 0.7165,
+    "max_prob_abnormal": 1.0,
+    "top_flagged_slices": [
+      {
+        "slice_name": "Tr-me_0217.jpg",
+        "prob_abnormal": 1.0
+      },
+      {
+        "slice_name": "Tr-me_0176.jpg",
+        "prob_abnormal": 1.0
+      },
+      {
+        "slice_name": "Tr-me_0754.jpg",
+        "prob_abnormal": 1.0
+      },
+      {
+        "slice_name": "Tr-pi_0649.jpg",
+        "prob_abnormal": 1.0
+      },
+      {
+        "slice_name": "Tr-pi_0886.jpg",
+        "prob_abnormal": 1.0
+      }
+    ]
+  },
+  "summary": "Review draft: Out of 857 unseen test MRI slices, 614 slices (71.7%) were flagged for potential abnormality (highest model probability: 1.00). Top flagged files: Tr-me_0217.jpg, Tr-me_0176.jpg, Tr-me_0754.jpg, Tr-pi_0649.jpg, Tr-pi_0886.jpg. Limitations: Screening aid only; cannot diagnose, subtype tumors, or generalize beyond this open dataset. Final decision remains with the radiologist."
+}
